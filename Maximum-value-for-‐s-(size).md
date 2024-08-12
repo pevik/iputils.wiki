@@ -15,6 +15,6 @@
 | Max. IPv6 packet size | 65575 |
 | Max. IPv6 payload | 65535 (header size: 40 bytes) |
 | Max. ICMP payload | **65507** = 65535 (IPv4 packet size) - 20 (min IPv4 header size) - 8 (ICMP header size) |
-| Max. ICMPv6 payload | **65527** = 65535 (IPv4 packet size) - 8 (ICMPv6 header size)
+| Max. ICMPv6 payload | **65527** = 65535 (IPv6 packet size) - 8 (ICMPv6 header size)
 
 Drove my attention due: https://github.com/iputils/iputils/issues/542
