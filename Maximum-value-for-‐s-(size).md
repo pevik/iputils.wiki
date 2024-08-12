@@ -1,4 +1,4 @@
-| Project | `127.0.0.1` | `::1` |
+| Project | Max `-s` value for `127.0.0.1` | Max `-s` value for `::1` |
 | ------- | ----------: | ----: 
 | [Busybox](https://git.busybox.net/busybox/tree/networking/ping.c#n955) | 65535 | 65535 |
 | [iputils s20190709](https://github.com/iputils/iputils/blob/s20190709/ping.c#L407) | 127992 | 127992 |
