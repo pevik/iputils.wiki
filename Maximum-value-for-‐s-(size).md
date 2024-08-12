@@ -1,7 +1,7 @@
 | Project version | Commit | Bug | Max `-s` value for `127.0.0.1` | Max `-s` value for `::1` | Note |
 | ------- | --- | --- | ----------: | ----: | --- |
 | [Busybox](https://git.busybox.net/busybox/tree/networking/ping.c#n955) (probably) >= 1.4.0 | [4a5cf16a3](https://git.busybox.net/busybox/commit/networking/ping.c?id=4a5cf16a368bf513a2c2e3b27821a37d3df3cf89) | | 65535 | 65535 | |
-| [fping](https://github.com/schweikert/fping/blob/develop/src/fping.c#L140) | | | 65488 | 65488 | Expects [IP header 40 bytes](https://github.com/schweikert/fping/blob/develop/src/fping.c#L138) and [max IP packet 65536 bytes](https://github.com/schweikert/fping/blob/develop/src/fping.c#L137) |
+| [fping](https://github.com/schweikert/fping/blob/develop/src/fping.c#L140) >= 2.4b2_to-ipv6 | | | 65488 | 65488 | Expects [IP header 40 bytes](https://github.com/schweikert/fping/blob/develop/src/fping.c#L138) and [max IP packet 65536 bytes](https://github.com/schweikert/fping/blob/develop/src/fping.c#L137) |
 | iputils s20100418 | [6fcbb46 ("ping6: do not allow too large packet size by -s option.")](https://github.com/iputils/iputils/blob/6fcbb46/ping.c#L490-L494) | https://bugs.debian.org/166845 | 65528 | 127992 | |
 | iputils s20200821 | [a647e2c ("ping: allow any package size to be defined by user")](https://github.com/iputils/iputils/blob/a647e2c/ping.c#L449) | [gh#210](https://github.com/iputils/iputils/issues/210) | `INT_MAX` (2147483647) | `INT_MAX` (2147483647) | |
 | [inetutils](https://git.savannah.gnu.org/cgit/inetutils.git/tree/ping) | | | 65399 | 65527 | |
