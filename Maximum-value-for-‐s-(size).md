@@ -1,6 +1,7 @@
 | Project | Bug | Max `-s` value for `127.0.0.1` | Max `-s` value for `::1` |
 | ------- | --- | ----------: | ----: 
 | [Busybox](https://git.busybox.net/busybox/tree/networking/ping.c#n955) | | 65535 | 65535 |
+| [fping](https://github.com/schweikert/fping/blob/develop/src/fping.c#L140) | | 65488 | 65488 |
 | iputils s20100418 [6fcbb46 ("ping6: do not allow too large packet size by -s option.")](https://github.com/iputils/iputils/blob/6fcbb46/ping.c#L490-L494) | https://bugs.debian.org/166845 | 65528 | 127992 |
 | iputils s20200821 [a647e2c ("ping: allow any package size to be defined by user")](https://github.com/iputils/iputils/blob/a647e2c/ping.c#L449) | https://github.com/iputils/iputils/issues/210 | `INT_MAX` (2147483647) | `INT_MAX` (2147483647) |
 | [inetutils](https://git.savannah.gnu.org/cgit/inetutils.git/tree/ping) | | 65399 | 65527 |
@@ -9,7 +10,7 @@
 | Protocol | Maximum size (bytes) |
 | ---------| ------|
 | Max. IPv4 packet size | 65535 |
-| Max. IPv4 payload | 65515-65475 (depending on header size: 20 bytes)
+| Max. IPv4 payload | 65515-65475 (depending on header size: 20-60 bytes)
 | Max. IPv6 packet size | 65575 |
 | Max. IPv6 payload | 65535 (header size: 40 bytes) |
 | Max. ICMP | **65507** = 65535 (IPv4 packet size) - 20 (IPv4 header size) - 8 (ICMP header size) |
