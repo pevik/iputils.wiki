@@ -6,7 +6,8 @@
 | iputils s20150815 | [25aaaf4 ("Allow ping to use IPv6 addresses")](https://github.com/iputils/iputils/commit/25aaaf4c58b485a5d9ec758a1f170cc5ec4073c4) | [gh#5](https://github.com/iputils/iputils/issues/5) | [127992](https://github.com/iputils/iputils/blob/25aaaf4c58b485a5d9ec758a1f170cc5ec4073c4/ping_common.c#L353) | 127992 | Unified max value |
 | iputils s20200821 | [a647e2c ("ping: allow any package size to be defined by user")](https://github.com/iputils/iputils/commit/a647e2cdbd9772bdaed61bf053b6c92c323b6061) | [gh#210](https://github.com/iputils/iputils/issues/210) | [`INT_MAX` (2147483647)](https://github.com/iputils/iputils/blob/a647e2c/ping.c#L449) | `INT_MAX` (2147483647) | |
 | [inetutils](https://git.savannah.gnu.org/cgit/inetutils.git/tree/ping) | | | [65399](https://git.savannah.gnu.org/cgit/inetutils.git/tree/ping/ping_impl.h#n19) | [65527](https://git.savannah.gnu.org/cgit/inetutils.git/tree/ping/ping6.h#n21) | |
-| **Real max. `-s` working value** | - | Linux kernel 6.9 | **65507** | **65527** | |
+| **Real max. `-s` working value** (Linux) | - | Linux kernel 6.9 | **65507** | **65527** | |
+| Real max. `-s` working value (FreeBSD) | - | FreeBSD 14.1 | **65507** | **9208** (theoretically 131024) | |
 
 | Protocol | Maximum size (bytes) |
 | ---------| ------|
